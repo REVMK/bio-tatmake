@@ -245,7 +245,7 @@ main{z-index:1}.profile{padding:37px 4px 34px}.portrait{width:112px;height:112px
     position = Math.min(lastStop,Math.max(0,-runway.getBoundingClientRect().top/step));
     let camera = position < ramp ? position*position/(2*ramp) : position-ramp/2;
     const nearestCard = Math.round(camera);
-    if (nearestCard===1 || nearestCard===2) {
+    if (nearestCard===1 || nearestCard===2 || nearestCard===4) {
       const offset = camera-nearestCard;
       const focusBlend = smooth(clamp((Math.abs(offset)-.065)/.09));
       camera = nearestCard+offset*focusBlend;
